@@ -1,0 +1,33 @@
+{
+  "name": "expense-tracker-proo",
+  "version": "1.0.0",
+  "description": "A full-stack personal finance manager built with the **MERN stack**. Users register, log in, record income and expenses, search and filter transactions, track a monthly budget, and analyse spending through interactive charts. Every user can only see their own data.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Refana1904/expense-tracker-pro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Refana1904/expense-tracker-pro/issues"
+  },
+  "homepage": "https://github.com/Refana1904/expense-tracker-pro#readme",
+  "dependencies": {
+    "@netlify/server": "^0.1.6",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2"
+  }
+}
