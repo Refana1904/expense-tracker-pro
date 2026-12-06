@@ -8,6 +8,25 @@ A full-stack personal finance manager built with the **MERN stack**. Users regis
 | Backend | Node.js, Express 5 |
 | Database | MongoDB Atlas via Mongoose |
 | Auth | JWT + bcryptjs |
+## Application Screenshots
+
+### Login
+![Login Page](docs/screenshots/login.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Transactions
+![Transactions](docs/screenshots/transaction.png)
+
+### Analytics
+![Analytics](docs/screenshots/analytics.png)
+
+### Profile
+![Profile](docs/screenshots/profile.png)
+
+### Add Transaction
+![Add Transaction](docs/screenshots/add_transaction.png)
 
 ## Features
 
